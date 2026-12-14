@@ -1,0 +1,30 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema base: Material 3 sin ActionBar (la Toolbar se define en el layout) -->
+    <style name="Base.Theme.NavView_ls_2026" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/uteq_green</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/uteq_green_container</item>
+        <item name="colorOnPrimaryContainer">@color/uteq_on_green_container</item>
+        <item name="colorSecondary">@color/uteq_gold</item>
+        <item name="colorSecondaryContainer">@color/uteq_green_container</item>
+        <item name="colorOnSecondaryContainer">@color/uteq_on_green_container</item>
+        <item name="colorSurface">@color/uteq_surface</item>
+        <item name="colorOnSurface">@color/uteq_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/uteq_on_surface_variant</item>
+        <item name="android:windowBackground">@color/uteq_surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.NavView_ls_2026" parent="Base.Theme.NavView_ls_2026" />
+
+    <!-- Iconos y textos de la Toolbar (flecha, hamburguesa y menú) -->
+    <style name="ThemeOverlay.NavView.Toolbar" parent="">
+        <item name="colorControlNormal">@color/toolbar_content</item>
+    </style>
+
+    <style name="TextAppearance.NavView.Title" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+    </style>
+</resources>

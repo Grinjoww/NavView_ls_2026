@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">NavView_ls_2026</string>
+
+    <string name="header_subtitle">Ingeniería de Software · UTEQ</string>
+
+    <string name="home_title">INICIO DE LA APP</string>
+    <string name="home_desc">Bienvenido. Abre el menú ☰ para explorar las secciones de la aplicación.</string>
+    <string name="clientes_title">CLIENTES</string>
+    <string name="clientes_desc">Consulta la lista de clientes y abre el detalle de cada uno.</string>
+    <string name="detalle_title">Detalle del Cliente</string>
+    <string name="detalle_desc">Pantalla secundaria: la flecha ← de la barra superior regresa a Clientes.</string>
+    <string name="productos_title">PRODUCTOS</string>
+    <string name="productos_desc">Catálogo de productos disponibles.</string>
+    <string name="noticias_title">NOTICIAS UTEQ</string>
+    <string name="noticias_desc">Últimas noticias y comunicados de la Universidad Técnica Estatal de Quevedo.</string>
+    <string name="revistas_title">REVISTAS UTEQ</string>
+    <string name="revistas_desc">Revistas científicas y publicaciones académicas de la UTEQ.</string>
+    <string name="videos_title">VIDEOS UTEQ</string>
+    <string name="videos_desc">Videos institucionales y contenido audiovisual de la UTEQ.</string>
+    <string name="tiktok_title">TIKTOK UTEQ</string>
+    <string name="tiktok_desc">Contenido corto y novedades de la UTEQ en TikTok.</string>
+    <string name="ver_detalles">Ver Detalles</string>
+    <string name="action_info">Información</string>
+    <string name="toast_info">Mi App</string>
+</resources>

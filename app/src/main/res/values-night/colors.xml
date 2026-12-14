@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="uteq_green">#8FD79A</color>
+    <color name="uteq_green_container">#0F5223</color>
+    <color name="uteq_on_green_container">#AAF4B4</color>
+    <color name="uteq_surface">#101510</color>
+    <color name="uteq_on_surface">#E0E4DC</color>
+    <color name="uteq_on_surface_variant">#C0C9BC</color>
+    <color name="toolbar_content">#FF00390F</color>
+</resources>
